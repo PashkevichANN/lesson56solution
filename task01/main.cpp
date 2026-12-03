@@ -14,9 +14,9 @@ int main() {
 
 	print("Before array: \n " + convert(array, size));
 	/*sort_bubble(array, size);*/
-	int count = sort_select(array, size);
+	/*int count = sort_select(array, size);*/
 	print("After array: \n " + convert(array, size));
-	print("count: " + to_string(count));
+	/*print("count: " + to_string(count));*/
 	free_array(array);
 
 	

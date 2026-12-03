@@ -41,9 +41,8 @@ int sort_bubble(int* array, int size) {
 	return count;
 }
 
-int sort_select(int* array, int size) {
+void sort_select(int* array, int size) {
 
-	int count = 0;
 	int* temp = new int [size] {};
 
 
@@ -51,7 +50,7 @@ int sort_select(int* array, int size) {
 	{
 
 		if (check(array, size)) {
-			return count;
+			return ;
 		}
 
 		int index = i;
@@ -65,12 +64,43 @@ int sort_select(int* array, int size) {
 
 		}
 
-		count++;
+		
 		int t = array[index];
 		array[index] = array[i];
 		array[i] = t;
 	}
 
 
-	return count;
+	return ;
+}
+
+
+// O(N^2)
+// best case + avg case = O(N)
+void sort_insert(int* array, int size)//рассматриваем по сравнению с
+//отсортированной частью массива
+{
+	for (int i = 1; i < size; i++)
+	{
+
+		int count = 0;
+		int t = array[i];
+		int j = array[i - 1];
+
+		while (j >= 0 && array[j] > t) {
+
+			array[j + 1] = array[j];
+
+
+			j--;
+		}
+		j++;
+		array[j] = t
+
+
+	}
+
+
+
+
 }
