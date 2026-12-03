@@ -40,21 +40,31 @@ int sort_bubble(int* array, int size) {
 	}
 	return count;
 }
+
 int sort_select(int* array, int size) {
+
 	int count = 0;
 	int* temp = new int [size] {};
 
 
-	for(int i= 0; i <size-1;i++)
+	for (int i = 0; i < size - 1; i++)
 	{
+
+		if (check(array, size)) {
+			return count;
+		}
+
 		int index = i;
+
 		for (int j = i + 1; j < size; j++) {
 
 			if (array[j] < array[index]) {
+				
 				index = j;
 			}
 
 		}
+
 		count++;
 		int t = array[index];
 		array[index] = array[i];
